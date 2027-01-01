@@ -1,0 +1,27 @@
+# What is never committed: secrets and runtime data, build output, OS and editor files, release files, and, in the public
+# repository, the notes for working on the private one.
+config.toml
+config.env
+.env
+*.env
+data/
+downloads/
+output/
+saved/
+
+/target/
+fuzz/target/
+
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/settings.json
+.worktrees/
+
+/dist/
+
+/AGENTS.md
+/CLAUDE.md
+/llms.txt
+/docs/codebase.md
